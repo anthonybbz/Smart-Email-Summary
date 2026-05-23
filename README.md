@@ -1,5 +1,5 @@
 # Smart-Email-Summary
-Automação que faz a leitura do emails recebidos nas últimas 12 horas, filtra os importantes com ia e te envia um resumo no Whatsapp.
+Automação que faz a leitura do emails recebidos nas últimas 12 horas, filtra os importantes com IA e te envia um resumo no Whatsapp.
 
 ---
 ## Bibliotecas utilizadas - Python
@@ -31,7 +31,7 @@ Mensagens Whatsapp:
 
 3- Conectamos com a API da anthropic;
 
-4- Criamos um função para analisar com base em um prompt o remetente, o assunto e o corpo dos emails selecionados;
+4- Criamos uma função para analisar com base em um prompt o remetente, o assunto e o corpo dos emails selecionados;
 
 5- Conectamos com a API da Z-api;
 
@@ -55,3 +55,14 @@ Mensagens Whatsapp:
 
 ---
 
+## Como rodar
+Instalações:
+!pip install imap-tools
+!pip install anthropic
+!pip install requests
+
+Configurar Variáveis:
+Preencha as variáveis conforme a seção "Configurações"
+
+Executar:
+Execute o arquivo projeto_email_ia.ipynb no Jupyter Notebook.
