@@ -39,3 +39,19 @@ Mensagens Whatsapp:
 
 ---
 
+## Configurações
+Email:
+  user = "user" - Seu email;
+  senha = "senha" - Sua senha de app(não é a senha do seu email, mas sim a senha de app quando você cria um app nas configurações da sua conta google.)
+
+IA:
+  api_key = api_key(você a encontra no console da anthropic)
+
+Mensagens Whatsapp:
+  INSTANCE_ID = INSTANCE_ID(você encontra no console do Z-api);
+  TOKEN = TOKEN(você encontra no console do Z-api);
+  CLIENT_TOKEN = CLIENT_TOKEN(você encontra no console do Z-api);
+  MEU_NUMERO = "MEU_NUMERO" - seu número do Whatsapp
+
+---
+
