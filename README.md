@@ -5,16 +5,20 @@ Automação que faz a leitura do emails recebidos nas últimas 12 horas, filtra 
 ## Bibliotecas utilizadas - Python
 Email:
   - imap-tools(MailBox,AND)
+
 Data:
   - datetime
   - timedelta
   - timezone
   - date
   - time
+
 IA:
   - anthropic
+
 Nativas do Python:
   - json
+
 Mensagens Whatsapp:
   - requests
 
